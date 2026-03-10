@@ -1,0 +1,52 @@
+# macOS
+.DS_Store
+
+# Xcode build artifacts
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.xccheckout
+.swiftpm/
+.build/
+
+# Xcode user-specific files (for open source)
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/*/xcuserdata/
+
+# Xcode backup files
+*.xcodeproj.backup/
+*.xcworkspace.backup/
+
+# Swift Package Manager
+# Keep Package.resolved committed for reproducible builds
+# Package.resolved
+
+# Local tools: ignore binaries and private data, keep scripts/docs
+/tools/**
+!/tools/*.md
+!/tools/README*
+!/tools/*.sh
+!/tools/*.py
+!/tools/*.swift
+
+# Keys / secrets anywhere (defense-in-depth)
+*.pem
+*.key
+*.priv
+*.private
+*.p12
+*.p8
+
+# Sparkle update artifacts (local testing)
+/slate-*.zip
+/slate/sign_output*.txt
+/sign_output*.txt
+/slate/slate-*.zip
+
+# Logs
+*.log
+

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Updates</key>
+	<dict>
+		<key>GitHubRepo</key>
+		<string>Slate-AI/slate-app</string>
+	</dict>
+	<key>AI</key>
+	<dict>
+		<key>Timeouts</key>
+		<dict>
+			<key>RequestTimeout</key>
+			<dict>
+				<key>Development</key>
+				<real>60</real>
+				<key>Staging</key>
+				<real>30</real>
+				<key>Production</key>
+				<real>30</real>
+			</dict>
+			<key>ResourceTimeout</key>
+			<dict>
+				<key>Development</key>
+				<real>300</real>
+				<key>Staging</key>
+				<real>120</real>
+				<key>Production</key>
+				<real>120</real>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>
