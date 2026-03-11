@@ -16,6 +16,18 @@
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/slate-ai/slate/releases/download/v1.0.0/slate-1.0.0.dmg">
+    <img src="https://img.shields.io/badge/Download-v1.0.0-blue?style=for-the-badge&logo=apple" alt="Download Now" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="screenshot.png" width="800" alt="Slate – AI search results for best running shoes for men" />
+</p>
+
 ---
 
 Slate an open-sourced AI-Workspace with a built-in Browser. 
