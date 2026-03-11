@@ -5,7 +5,7 @@
 	<key>Updates</key>
 	<dict>
 		<key>GitHubRepo</key>
-		<string>Slate-AI/slate-app</string>
+		<string>slate-ai/slate</string>
 	</dict>
 	<key>AI</key>
 	<dict>
