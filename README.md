@@ -30,7 +30,7 @@
 
 ---
 
-Slate an open-sourced AI-Workspace with a built-in Browser. 
+Slate is an open-sourced AI-Workspace with a built-in Browser. 
 
 Most browsers bolt AI on as an afterthought to a browser. Slate follows an opposite approach, where it's an AI-assistant first and browser is an extension to that. 
 
@@ -163,12 +163,3 @@ Tests live in `slateTests/` and use Swift Testing.
 
 ---
 
-## License
-
-MIT. See [LICENSE](LICENSE) for details.
-
----
-
-<p align="center">
-  Built with SwiftUI on macOS · Powered by Claude, GPT-4, Gemini, and Ollama
-</p>
